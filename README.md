@@ -2,7 +2,7 @@
 
 Personal portfolio site for Maheswari Vijayakumar, a Senior QA Automation Engineer with 8+ years of experience in Playwright, Robot Framework, Selenium, API testing, and AI chatbot and voice testing.
 
-**Live site:** https://YOUR-USERNAME.github.io (replace with your site or custom domain)
+**Live site:** https://mahemahi.github.io/profile/
 
 ## What's on the site
 
