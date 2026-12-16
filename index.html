@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maheswari Vijayakumar | Senior QA Automation Engineer</title>
+<meta name="description" content="Senior QA Automation Engineer with 8+ years of experience in Playwright, Robot Framework, Selenium, API testing and AI chatbot and voice testing. Based in Bangalore.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%85%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F2F5F7; --surface:#FFFFFF; --ink:#14212B; --muted:#4F5F6C; --line:#D3DCE3; --pass:#0B7A5C;
+  --head:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --body:'Public Sans','Segoe UI',system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0F1A22; --surface:#15232D; --ink:#E6EDF2; --muted:#9FB0BC; --line:#26394664; --pass:#3DD6A3; color-scheme:dark}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-color:var(--pass);text-underline-offset:3px}
+a:hover{color:var(--pass)}
+:focus-visible{outline:3px solid var(--pass);outline-offset:3px;border-radius:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 1.5rem}
+header.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;height:3.5rem}
+.nav strong{font:700 1.05rem var(--head)}
+.nav ul{display:flex;gap:1.25rem;list-style:none;margin:0;padding:0;font-size:.95rem;overflow-x:auto}
+.nav a{text-decoration:none;color:var(--muted);white-space:nowrap}
+.nav a:hover{color:var(--ink)}
+section{padding:4.5rem 0 0}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
+h2{font-size:1.9rem;font-weight:700;margin-bottom:1.75rem}
+h3{font-size:1.2rem;font-weight:700}
+p{margin:0 0 1rem;max-width:68ch}
+.muted{color:var(--muted)}
+
+/* hero */
+.hero{padding-top:4rem}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:3rem;align-items:center}
+h1{font-size:clamp(2.6rem,6vw,4.4rem);font-weight:700;letter-spacing:-.02em}
+.role{font:500 1.25rem var(--head);margin:1rem 0 1.25rem;color:var(--pass)}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{display:inline-block;padding:.7rem 1.2rem;border:2px solid var(--ink);border-radius:6px;font-weight:600;text-decoration:none}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--pass);color:var(--pass)}
+.btn.primary:hover{background:var(--pass);color:var(--bg)}
+.run{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.25rem 1.4rem;font-size:.95rem}
+.run h2{font:600 .95rem var(--body);margin:0 0 .9rem;color:var(--muted)}
+.run ul{list-style:none;margin:0;padding:0}
+.run li{display:flex;gap:.7rem;padding:.4rem 0;border-top:1px solid var(--line)}
+.run li:first-child{border-top:0}
+.run li::before{content:"";flex:none;width:1.1rem;height:1.1rem;margin-top:.22rem;border-radius:50%;background:var(--pass) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.7 2.7L12 5.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.run li.pending{opacity:.25}
+.run li.pending::before{background:var(--line);background-image:none}
+.run li{transition:opacity .3s}
+.run .sum{margin:.9rem 0 0;padding-top:.8rem;border-top:2px solid var(--ink);font-weight:600}
+
+/* about + facts */
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem}
+.facts{display:grid;gap:1rem;margin:0}
+.facts div{border-left:3px solid var(--pass);padding-left:1rem}
+.facts dt{font:700 1.6rem var(--head)}
+.facts dd{margin:0;color:var(--muted);font-size:.95rem}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem 3rem;margin:0}
+.skills dt{font:700 1rem var(--head);margin-bottom:.2rem}
+.skills dd{margin:0 0 .25rem;color:var(--muted)}
+
+/* experience */
+.job{position:relative;padding:0 0 2.5rem 1.75rem;border-left:2px solid var(--line)}
+.job:last-child{padding-bottom:0}
+.job::before{content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--pass)}
+.job .meta{color:var(--muted);margin:.2rem 0 .9rem;font-size:.95rem}
+ul.tight{margin:0;padding-left:1.15rem}
+ul.tight li{margin-bottom:.45rem;max-width:72ch}
+ul.tight li::marker{color:var(--pass)}
+
+/* projects */
+.proj{padding:1.5rem 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:2px solid var(--ink)}
+.proj .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1rem;align-items:baseline}
+.company{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 1rem;margin-top:2.5rem;padding:1rem 0 .25rem;border-top:2px solid var(--pass)}
+.company h3{font-size:1.4rem}
+.company + .proj{border-top:0}
+.proj .tools{color:var(--muted);font-size:.92rem;margin:.3rem 0 .8rem}
+
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:2rem 3rem}
+footer{margin-top:5rem;border-top:1px solid var(--line);padding:2.5rem 0 3rem}
+footer h2{margin-bottom:1rem}
+footer .links{display:flex;flex-wrap:wrap;gap:1.5rem;font-weight:600}
+footer small{display:block;margin-top:2rem;color:var(--muted)}
+
+@media (max-width:760px){
+  .hero .wrap,.about,.edu,.skills{grid-template-columns:1fr}
+  .nav ul{gap:1rem}
+  section{padding-top:3.5rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.run li{transition:none}}
+@media print{.nav{display:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <strong>Maheswari V.</strong>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="top">
+  <div class="wrap">
+    <div>
+      <h1 id="top">Maheswari Vijayakumar</h1>
+      <p class="role">Senior QA Automation Engineer</p>
+      <p>I build test automation that teams can trust. Over 8 years I have tested web, mobile, TV, APIs, databases, AI chatbots and AI voice calling, and I now lead QA on a SaaS platform in Bangalore.</p>
+      <div class="cta">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn" href="#projects">See my projects</a>
+      </div>
+    </div>
+    <aside class="run" aria-label="Highlights from my current role">
+      <h2>Latest run: Tenant Inc., 2025 to 2026</h2>
+      <ul id="run">
+        <li>Keyword-driven Robot Framework suite built</li>
+        <li>Suite upgraded to Playwright, flaky tests down 30%</li>
+        <li>AI voice call scenarios covered, 30+ edge cases</li>
+        <li>Chatbot intents, fallbacks and flows verified</li>
+        <li>Twilio calls, SMS and email workflows verified</li>
+        <li>Australia, New Zealand and US regions validated</li>
+      </ul>
+      <p class="sum">6 of 6 passed</p>
+    </aside>
+  </div>
+</section>
+
+<section id="about" aria-labelledby="about-h">
+  <div class="wrap about">
+    <div>
+      <h2 id="about-h">About</h2>
+      <p>I am a QA engineer who started in manual testing and grew into framework design, API testing and, most recently, testing AI products. I like finding the bug that only shows up when a call drops, a customer is in another time zone, or a chatbot is asked something unexpected.</p>
+      <p>I work in Agile teams, review teammates' test cases and scripts, and track defects in Jira so developers and product owners can act on them quickly.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>8+ years</dt><dd>in software quality assurance</dd></div>
+      <div><dt>40%</dt><dd>less manual regression time from a keyword-driven framework</dd></div>
+      <div><dt>3 regions</dt><dd>Australia, New Zealand and the US validated</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="skills" aria-labelledby="skills-h">
+  <div class="wrap">
+    <h2 id="skills-h">Skills</h2>
+    <dl class="skills">
+      <div><dt>Automation</dt><dd>Playwright (Python), Robot Framework, Selenium WebDriver, SeleniumLibrary, TestNG, Pytest, Page Object Model</dd></div>
+      <div><dt>API and data</dt><dd>Postman, REST and SOAP testing, Playwright API automation, MySQL, SQL validation</dd></div>
+      <div><dt>AI and voice</dt><dd>AI chatbot testing, AI voice call testing, ROAK, Twilio (voice and SMS), agentic testing, ChatGPT, Claude, Copilot</dd></div>
+      <div><dt>CI/CD and cloud</dt><dd>GitHub Actions, Jenkins, GitLab, AWS (S3), Azure, Grafana, AWS logs, Postmark</dd></div>
+      <div><dt>Testing types</dt><dd>Functional, regression, smoke, E2E, cross-browser, exploratory, performance, mobile (Android and iOS)</dd></div>
+      <div><dt>Process and tools</dt><dd>Agile Scrum, Kanban, STLC, Jira, Confluence, Mantis, Zoho Bug Tracker, Git, GitHub</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="experience" aria-labelledby="exp-h">
+  <div class="wrap">
+    <h2 id="exp-h">Experience</h2>
+
+    <article class="job">
+      <h3>Senior Software Engineer, Level 2 (Team Lead)</h3>
+      <p class="meta">Tenant Inc., Bangalore. Mar 2025 to Dec 2026</p>
+      <ul class="tight">
+        <li>Designed a keyword-driven UI framework in Python and Robot Framework, cutting manual regression time by 40%.</li>
+        <li>Upgraded the framework to Playwright, improving speed, stability and cross-browser coverage, and reducing flaky tests by 30%.</li>
+        <li>Wrote ROAK scripts to validate AI voice calls: call start, speech recognition, response accuracy, routing and call end.</li>
+        <li>Covered 30+ edge cases such as no answer, dropped calls, invalid numbers, silence and interrupted conversations.</li>
+        <li>Tested inbound and outbound Twilio calls, checking connectivity, call status, call logs and number configuration.</li>
+        <li>Tested an AI chatbot for intent recognition, response accuracy, fallback handling and conversation flow.</li>
+        <li>Tested every API call and error code, plus performance, document rendering, refunds, payment reversals and auction flows.</li>
+        <li>Validated region-specific settings for Australia, New Zealand and US clients: phone formats, time zones and communication behavior.</li>
+        <li>Reviewed teammates' test cases and automation scripts to keep quality consistent in release management.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <h3>Quality Analyst</h3>
+      <p class="meta">Republic World, SARG Global Pvt Ltd, Bangalore. Nov 2019 to Mar 2025</p>
+      <ul class="tight">
+        <li>Tested desktop and mobile web, AMP pages, Android and iOS apps, TV apps, REST and SOAP APIs, and databases.</li>
+        <li>Built Selenium (Java) automation with TestNG and POM, and used Google Analytics to verify real-time tracking.</li>
+        <li>Ran every phase of the STLC in Agile teams, using Postman, SQL, Jira, Mantis, Jenkins, AWS S3 and Google Cloud.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <h3>Quality Assurance Engineer</h3>
+      <p class="meta">Instinctus.ai, Bangalore. Aug 2018 to Sep 2019</p>
+      <ul class="tight">
+        <li>Handled manual, Android and API testing, and prepared OCR test data used to train a machine learning model.</li>
+        <li>Wrote, reviewed and executed test cases for AI products.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section id="projects" aria-labelledby="proj-h">
+  <div class="wrap">
+    <h2 id="proj-h">Projects</h2>
+
+    <article class="proj">
+      <div class="head"><h3>Alita Chatbot and Alita Voice (SaaS platform)</h3><span class="muted">2025 to 2026</span></div>
+      <p class="tools">Python, Playwright, Robot Framework, ROAK, Twilio, Postman, MySQL, Jira, GitHub, AWS</p>
+      <ul class="tight">
+        <li>Validated AI voice calling, chatbot flows and edge cases with ROAK scripts.</li>
+        <li>Tested Twilio calls, SMS and email workflows, manager task creation and document rendering.</li>
+        <li>Moved the Robot Framework suite to Playwright and cut regression time by 40%.</li>
+        <li>Tested the mobile app on Android and iOS.</li>
+      </ul>
+    </article>
+
+    <article class="proj">
+      <div class="head"><h3>SARG, Republic World</h3><span class="muted">Nov 2019 to Mar 2025</span></div>
+      <p class="tools">Selenium (Java), TestNG, Maven, Postman, SQL, Jira, Mantis, Jenkins, GitHub</p>
+      <ul class="tight">
+        <li>Tested the CMS, web, AMP, mobile apps and TV apps of a four-channel news platform.</li>
+        <li>Ran API tests for early feedback, validated data with SQL, and verified GA tracking and Google Search Console.</li>
+        <li>Ran regression and smoke tests after every deployment.</li>
+      </ul>
+    </article>
+
+    <article class="proj">
+      <div class="head"><h3>Rbeta, Emerging Awards</h3><span class="muted">3 months</span></div>
+      <p class="tools">Postman, Jira, Strapi, Python, GitHub</p>
+      <ul class="tight">
+        <li>Tested an event registration site covering sign-up, entry fee payment and event pass generation.</li>
+        <li>Turned business requirements into test cases, led scrum meetings and coordinated deployments.</li>
+      </ul>
+    </article>
+
+    <div class="company">
+      <h3>Instinctus.ai</h3>
+      <span class="muted">2018 to 2019</span>
+    </div>
+
+    <article class="proj">
+      <div class="head"><h3>Tabner Workforce Management Portal</h3><span class="muted">May 2019 to Sep 2019</span></div>
+      <p class="tools">Zoho Bug Tracker, Postman, Jira</p>
+      <ul class="tight">
+        <li>Tested an employee portal for a US client, including OCR-extracted data and HR, Admin and Executive access roles.</li>
+        <li>Prepared bulk-upload test data and ran API, regression and smoke tests.</li>
+      </ul>
+    </article>
+
+    <article class="proj">
+      <div class="head"><h3>Autograding.ai</h3><span class="muted">Aug 2018 to Apr 2019</span></div>
+      <p class="tools">Zoho Bug Tracker, Postman, Jira, AWS</p>
+      <ul class="tight">
+        <li>Tested an AI assessment platform that grades objective and subjective answers and gives feedback.</li>
+        <li>Verified student and teacher analytics reports and prepared OCR data for model training.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section aria-labelledby="edu-h">
+  <div class="wrap edu">
+    <div>
+      <h2 id="edu-h">Education</h2>
+      <p><strong>B.Tech, Information Technology</strong><br>Parisutham Institute of Technology and Science (Anna University), Thanjavur<br><span class="muted">2013 to 2017</span></p>
+    </div>
+    <div>
+      <h2>Learning</h2>
+      <ul class="tight">
+        <li>ISTQB Foundation Level</li>
+        <li>Playwright Automation (Udemy)</li>
+        <li>Python and Selenium (Udemy)</li>
+        <li>Manual Testing, Selenium Java and SQL (Q-spiders)</li>
+        <li>Practical GitHub Actions (LinkedIn Learning)</li>
+        <li>Claude Code in Action by Anthropic (LinkedIn Learning)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>I am open to Senior QA Automation, SDET and QA Lead roles. Email is the fastest way to reach me.</p>
+    <div class="links">
+      <a href="mailto:mahekumar13@gmail.com">mahekumar13@gmail.com</a>
+      <a href="https://linkedin.com/in/maheswari-vijayakumar" rel="noopener">LinkedIn</a>
+      <span class="muted">Bangalore, India</span>
+    </div>
+    <small>&copy; <span id="yr">2026</span> Maheswari Vijayakumar</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var list = document.getElementById('run');
+  if (!list || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var items = Array.prototype.slice.call(list.children);
+  items.forEach(function(li){ li.classList.add('pending'); });
+  items.forEach(function(li, i){
+    setTimeout(function(){ li.classList.remove('pending'); }, 500 + i * 450);
+  });
+})();
+</script>
+</body>
+</html>
